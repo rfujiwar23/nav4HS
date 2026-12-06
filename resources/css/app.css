@@ -86,6 +86,12 @@ ul {
   display: none;
 }
 
+body {
+  background: rgba(221,221,221, 0.86);
+  height:100vh;
+}
+
+
 /* Mobile dropdown */
 @media (max-width: 768px) {
   .nav-toggle {
@@ -184,3 +190,6 @@ ul {
     opacity: 1;
   }
 }
+
+
+
