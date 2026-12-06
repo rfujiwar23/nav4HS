@@ -191,5 +191,314 @@ body {
   }
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
+.plans-section {
+  max-width: 980px;
+  width:100%;
+  margin: 0 auto;
+}
 
+/* 共通対象設備ブロック */
+.common-scope-box {
+  padding: 1.15rem 1.25rem;
+  background-color: #faf7f2;
+  border: 1px solid #dfd5c7;
+  border-radius: 0.875rem;
+}
+
+.common-scope-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.common-scope-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #b84a14;
+  background-color: #fde8dc;
+  border-radius: 9999px;
+}
+
+.common-scope-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.common-scope-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.common-scope-list li {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.875rem;
+  color: #374151;
+  background-color: #ffffff;
+  border: 1px solid #e5ddd2;
+  border-radius: 9999px;
+}
+
+/* スマホ用スクロール案内 */
+.scroll-guide-banner {
+  display: none;
+}
+
+/* 比較テーブルコンテナ */
+.cmp-table-wrap {
+  margin-top: 1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.875rem;
+  background-color: #ffffff;
+}
+
+.cmp-table-wrap:focus-visible {
+  outline: 2px solid #e86b18;
+  outline-offset: 2px;
+}
+
+.cmp-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.cmp-table .col-label {
+  width: 7.5rem;
+}
+
+.cmp-table .col-plan {
+  width: calc((100% - 7.5rem) / 3);
+}
+
+.cmp-table th,
+.cmp-table td {
+  padding: 1rem 0.85rem;
+  border-bottom: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.cmp-table th:last-child,
+.cmp-table td:last-child {
+  border-right: 0;
+}
+
+.cmp-table tbody tr:last-child th,
+.cmp-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cmp-table thead th {
+  background-color: #f9fafb;
+  vertical-align: bottom;
+}
+
+.cmp-table thead th.is-rec,
+.cmp-table tbody td.is-rec {
+  background-color: #fff7f2;
+}
+
+.cmp-table tbody th.row-head {
+  background-color: #f9fafb;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.cmp-lead-bubble {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #374151;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.625rem;
+}
+
+.cmp-rec-badge {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #e86b18;
+  border-radius: 9999px;
+}
+
+.cmp-plan-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.cmp-cell-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.base-only-text {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #6b7280;
+}
+
+.extra-scope-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  font-size: 0.875rem;
+  color: #1f2937;
+}
+
+.extra-scope-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0;
+}
+
+.plus-mark {
+  font-weight: 700;
+  color: #e86b18;
+}
+
+.save-pill {
+  display: inline-block;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #b84a14;
+  background-color: #fde8dc;
+  border-radius: 0.5rem;
+}
+
+.pay-label {
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+.price-val {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+}
+
+.price-val small {
+  margin-left: 0.15rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.price-monthly {
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #e86b18;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: background-color 0.18s ease;
+}
+
+.cta-btn:hover {
+  background-color: #b84a14;
+}
+
+.footnote-txt {
+  margin-top: 0.65rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-align: right;
+}
+
+/* モバイル・タブレット対応（横スクロール有効・固定列なし） */
+@media (max-width: 768px) {
+  .scroll-guide-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.85rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #9a3412;
+    background-color: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 0.5rem;
+  }
+
+  .cmp-table-wrap {
+    margin-top: 0.5rem;
+  }
+
+  .cmp-table {
+    min-width: 580px;
+  }
+
+  .cmp-table .col-label {
+    width: 6rem;
+  }
+
+  .cmp-table .col-plan {
+    width: 11.5rem;
+  }
+
+  .cmp-table th,
+  .cmp-table td {
+    padding: 0.75rem 0.6rem;
+  }
+
+  .price-val {
+    font-size: 1.15rem;
+  }
+
+  .cta-btn {
+    min-height: 2.5rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+}

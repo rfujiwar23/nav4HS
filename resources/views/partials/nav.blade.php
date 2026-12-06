@@ -7,7 +7,7 @@
     <nav id="site-nav" class="site-nav" aria-label="Primary">
       <a href="{{ route('home') }}" @class(['site-nav__link', 'is-active' => request()->routeIs('home')]) @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
       <a href="{{ route('about') }}" @class(['site-nav__link', 'is-active' => request()->routeIs('about')]) @if(request()->routeIs('about')) aria-current="page" @endif>About</a>
-      <a href="{{ route('product') }}" @class(['site-nav__link', 'is-active' => request()->routeIs('product')]) @if(request()->routeIs('product')) aria-current="page" @endif>Product</a>
+      <a href="{{ route('products') }}" @class(['site-nav__link', 'is-active' => request()->routeIs('products')]) @if(request()->routeIs('product')) aria-current="page" @endif>Products</a>
       <a href="{{ route('contact') }}" @class(['site-nav__link', 'is-active' => request()->routeIs('contact')]) @if(request()->routeIs('contact')) aria-current="page" @endif>Contact</a>
     </nav>
 
